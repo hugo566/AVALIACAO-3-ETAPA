@@ -1,0 +1,93 @@
+* {
+  box-sizing: border-box;
+  font-family: Arial;
+  color: white;
+}
+body {
+  margin: 0;
+  background: #5c5c5c;
+  color: white;
+}
+.container {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 16px;
+}
+.btn {
+  display: inline-block;
+  padding: 8px 12px;
+  border-radius: 8px;
+  background: #01fd6a;
+  color: #fff;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+}
+.topbar {
+  background: #444444;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+.topbar .container {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.logo {
+  font-weight: 700;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 20px;
+}
+.topnav a {
+  margin-left: 12px;
+  text-decoration: none;
+  color: #fffbfb;
+}
+.search input {
+  padding: 8px 10px;
+  width: 220px;
+  background-color: #cccccc;
+}
+.card {
+  background: #444444;
+  padding: 12px;
+  border-radius: 20px;
+  margin-bottom: 12px;
+
+}
+.form-row {
+  margin-bottom: 10px;
+}
+.input,
+textarea,
+select {
+  width: 100%;
+  padding: 10px;
+  border-radius: 6px;
+  background-color: #cccccc;
+  color: white;
+}
+.profile-pic {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+.post-content {
+  white-space: pre-wrap;
+  margin-top: 8px;
+}
+.likes {
+  font-size: 14px;
+  color: #333;
+  margin-top: 8px;
+}
+.small {
+  font-size: 13px;
+  color: #666;
+}
+.center {
+  text-align: center;
+}
